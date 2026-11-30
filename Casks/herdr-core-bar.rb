@@ -1,6 +1,6 @@
 cask "herdr-core-bar" do
-  version "0.1.1"
-  sha256 "2a49a0c10a658b0ff1b9b795bfaa2febc72917621566917bff54494980c07090"
+  version "0.2.0"
+  sha256 "12256094f49a4d06e26ce593179b93674846976008beb68357b33f45adc5c4c6"
 
   url "https://github.com/olohmann/herdr-core-bar/releases/download/v#{version}/HerdrCoreBar-#{version}.dmg"
   name "Herdr Core Bar"
