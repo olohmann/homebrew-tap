@@ -1,6 +1,6 @@
 cask "copilot-model-bridge" do
-  version "2.0.0"
-  sha256 "6a73fcd0c138cbbf0331949a05b2e966b05fa21f4198b2a14d7521abe22c0ffc"
+  version "2.1.1"
+  sha256 "0d0d6c9f2ecfc0846a06d94b181733400891a598674c6af7d2e8f1e267d37947"
 
   url "https://github.com/olohmann/copilot-model-bridge/releases/download/v#{version}/CopilotModelBridge-#{version}-arm64.dmg"
   name "Copilot Model Bridge"
